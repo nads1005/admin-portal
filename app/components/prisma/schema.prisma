@@ -1,0 +1,9 @@
+model Restoration {
+  id         String   @id @default(uuid())
+  metadata   Json
+  status     String   @default("pending")
+  approvals  String[] @default([])
+  minted     Boolean  @default(false)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+}
